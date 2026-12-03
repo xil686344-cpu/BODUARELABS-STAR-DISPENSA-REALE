@@ -6,9 +6,9 @@
 
 Suggère des recettes depuis ton vrai garde-manger, triées par couverture (tout → il manque un). Aucun plan imposé. Hors-ligne, sans comptes.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-fr.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-fr.png)
 
 ## Comment ça marche
 
