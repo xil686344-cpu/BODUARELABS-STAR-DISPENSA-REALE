@@ -6,9 +6,9 @@
 
 Sugiere recetas de tu despensa real, ordenadas por cobertura (todo → falta uno). Ningún plan impuesto. Sin conexión, sin cuentas.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-es.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-es.png)
 
 ## Cómo funciona
 
