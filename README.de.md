@@ -6,9 +6,9 @@
 
 Schlägt Rezepte aus deinem echten Vorrat vor, sortiert nach Abdeckung (alles da → eins fehlt). Kein aufgezwungener Plan. Offline, keine Konten.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-de.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-de.png)
 
 ## Wie es funktioniert
 
