@@ -1,0 +1,9 @@
+{
+  "pantry": ["pasta", "passata di pomodoro", "aglio", "olio", "uova", "riso", "cipolla"],
+  "recipes": [
+    {"id": "aglio-olio", "title": "Spaghetti aglio e olio", "needs": ["pasta", "aglio", "olio"]},
+    {"id": "matriciana", "title": "Bucatini alla matriciana", "needs": ["pasta", "passata di pomodoro", "guanciale"]},
+    {"id": "frittata", "title": "Frittata di cipolle", "needs": ["uova", "cipolla", "olio"]},
+    {"id": "riso-pomodoro", "title": "Riso al pomodoro", "needs": ["riso", "passata di pomodoro", "cipolla"]}
+  ]
+}
