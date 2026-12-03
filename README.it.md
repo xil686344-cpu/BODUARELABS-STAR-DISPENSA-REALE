@@ -8,9 +8,9 @@ Suggerisce ricette dalla tua dispensa reale, ordinate per copertura
 (tutti gli ingredienti → ne manca uno solo). Nessun piano alimentare imposto.
 Offline per PC, Mac, iOS e Android. Niente account, niente cloud.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-it.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-it.png)
 
 ## Come funziona
 
